@@ -12,24 +12,29 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 
 | Metric | Value |
 | :--- | :--- |
-| **Deduplicated Verified Files** | `10` (`10` Python / `0` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
+| **Deduplicated Verified Files** | `12` (`11` Python / `1` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
 | **Core Stack** | Python 3.11+, PowerShell 5.1, SQLite, REST/WebSocket Telemetry |
 | **Security Posture** | Automated pre-commit secret firewall (`.env`, API keys, tokens, and SQLite databases excluded by design) |
 | **Quality Gate** | 100% Python AST compile-verified + PowerShell AST verified + GitHub Actions CI |
-| **Last Verified Sync** | `2026-12-15 10:57:00 EST` |
+| **Last Verified Sync** | `2026-12-16 03:22:34 EST` |
 
 ## Key Python Modules
 
-- `src/python/b2b_reply_monitor - Copy.py`
+- `src/python/b2b_reply_monitor.py`
 - `src/python/daily_revenue_telemetry.py`
 - `src/python/live_orders_monitor.py`
 - `src/python/mempool_monitor.py`
 - `src/python/ngrok_monitor.py`
-- `src/python/phase38_telemetry_router - Copy.py`
+- `src/python/phase38_telemetry_router.py`
 - `src/python/quant_spread_monitor.py`
+- `src/python/telemetry_daemon.py`
 - `src/python/weekly_health_digest_443.py`
-- `src/python/youtube_analytics_puller - Copy.py`
+- `src/python/youtube_analytics_puller.py`
 - `src/python/youtube_analytics_tracker.py`
+
+## PowerShell Automation Scripts
+
+- `scripts/powershell/MempoolMonitor.ps1`
 
 ## Local Quick Start
 
