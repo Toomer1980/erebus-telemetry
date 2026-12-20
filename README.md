@@ -12,11 +12,11 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 
 | Metric | Value |
 | :--- | :--- |
-| **Deduplicated Verified Files** | `12` (`11` Python / `1` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
+| **Deduplicated Verified Files** | `14` (`12` Python / `2` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
 | **Core Stack** | Python 3.11+, PowerShell 5.1, SQLite, REST/WebSocket Telemetry |
 | **Security Posture** | Automated pre-commit secret firewall (`.env`, API keys, tokens, and SQLite databases excluded by design) |
 | **Quality Gate** | 100% Python AST compile-verified + PowerShell AST verified + GitHub Actions CI |
-| **Last Verified Sync** | `2026-12-18 09:01:51 EST` |
+| **Last Verified Sync** | `2026-12-20 02:02:20 EST` |
 
 ## Key Python Modules
 
@@ -24,6 +24,7 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 - `src/python/daily_revenue_telemetry.py`
 - `src/python/live_orders_monitor.py`
 - `src/python/mempool_monitor.py`
+- `src/python/network_telemetry.py`
 - `src/python/ngrok_monitor.py`
 - `src/python/phase38_telemetry_router.py`
 - `src/python/quant_spread_monitor.py`
@@ -35,6 +36,7 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 ## PowerShell Automation Scripts
 
 - `scripts/powershell/MempoolMonitor.ps1`
+- `scripts/powershell/SovereignCore_AutoApply_And_ResponseMonitor_v13.ps1`
 
 ## Local Quick Start
 
